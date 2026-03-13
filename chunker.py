@@ -27,8 +27,6 @@ def main():
     Main function
     '''
 
-    RAWDATA = BASEPATH / "data" /"pokemon.csv"
-
     try:
         header = sys.stdin.readline()
     except IOError as error:

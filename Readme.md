@@ -31,7 +31,7 @@ A data pipeline built with Python using pandas and SQL, using ETL to load a data
 - main.py
 
 # movies_dataset.csv
-This is a CSV file from Kaggle (https://www.kaggle.com/datasets/chaitanyahivlekar/large-movie-dataset/data) containing over 200,000 movies watched by 7,000+ unique users along with ratings and genre. Contains columns for user_id, movie_name, rating, and genre. About 25 million rows (~1.6 GB).
+This is a CSV file from Kaggle (https://www.kaggle.com/datasets/chaitanyahivlekar/large-movie-dataset/data) containing over 200,000 movies watched by 7,000+ unique users along with ratings and genre from IMDB. Contains columns for user_id, movie_name, rating, and genre. About 25 million rows (~1.6 GB).
 
 # chunker.py
 Script to split CSV file into multiple smaller CSV files containing 500,000 rows each.
