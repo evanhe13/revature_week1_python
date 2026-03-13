@@ -28,6 +28,7 @@ A data pipeline built with Python using pandas and SQL, using ETL to load a data
 - extractor.py
 - transformer.py
 - loader.py
+- main.py
 
 # movies_dataset.csv
 This is a CSV file from Kaggle (https://www.kaggle.com/datasets/chaitanyahivlekar/large-movie-dataset/data) containing over 200,000 movies watched by 7,000+ unique users along with ratings and genre. Contains columns for user_id, movie_name, rating, and genre. About 25 million rows (~1.6 GB).
@@ -49,6 +50,10 @@ Clean and transform dataframe from extractor.py. Normalize user reviews and movi
 
 # loader.py
 Operates on dataframes from transformer.py and loads data into a data warehouse using SQLite.
+
+# main.py
+Main function call that orchestrates the data pipeline.
+Calls chunker.py -> extractor.py -> transformer.py -> loader.py.
 
 
 
